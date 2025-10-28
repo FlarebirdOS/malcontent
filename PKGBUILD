@@ -4,7 +4,7 @@ pkgname=(
 )
 pkgbase=malcontent
 pkgver=0.13.1
-pkgrel=1
+pkgrel=2
 pkgdesc="Parental control support for applications"
 url="https://gitlab.freedesktop.org/pwithnall/malcontent"
 arch=('x86_64')
@@ -13,6 +13,7 @@ depends=(
     'accountsservice'
     'appstream'
     'dbus'
+    'flatpak'
     'gcc-libs'
     'glib2'
     'glibc'
